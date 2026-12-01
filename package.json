@@ -1,0 +1,9 @@
+{
+  "name": "flop-main-relay",
+  "version": "1.0.0",
+  "description": "Dedicated traffic relay for the Flop main wallet: token-gated chain WS tunnel and miner HTTP proxy. Holds no keys.",
+  "license": "MIT",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
